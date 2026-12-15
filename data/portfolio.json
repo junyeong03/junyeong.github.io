@@ -1,0 +1,86 @@
+{
+  "items": [
+    {
+      "kind": "project",
+      "id": "cafeteria-nutrition-app",
+      "title": { "ko": "학식 연동 AI 영양분석 앱", "en": "Campus Cafeteria AI Nutrition App" },
+      "summary": {
+        "ko": "학교 식당 메뉴를 날짜·식당별로 보여 주고, 고른 메뉴의 영양 정보를 합산해 1일 권장량과 비교하는 Flutter 앱입니다. 크롤러(Apps Script)와 API 서버(Cloudflare Workers + D1)로 구성된 팀 프로젝트입니다.",
+        "en": "A Flutter app that shows campus cafeteria menus by date and restaurant, sums the nutrition of selected dishes and compares it with daily recommendations. A team project with an Apps Script crawler and a Cloudflare Workers + D1 API."
+      },
+      "role": {
+        "ko": "첫 화면인 ‘오늘의 학식’ 메뉴 목록 화면 구현 (식당별 카드 UI, 메뉴 선택, 상세 화면 이동)",
+        "en": "Built the 'Today's Menu' home screen: per-restaurant cards, menu selection and navigation to details"
+      },
+      "period": { "start": "2026-04", "end": "2026-05" },
+      "stack": ["Flutter", "Dart", "Firebase"],
+      "tags": ["flutter", "dart", "firebase", "team", "mobile"],
+      "links": [
+        { "label": "Frontend", "url": "https://github.com/26-HUFS-OSS-13/cafeteria" },
+        { "label": "Server", "url": "https://github.com/26-HUFS-OSS-13/server" },
+        { "label": "Crawler", "url": "https://github.com/26-HUFS-OSS-13/crawler" }
+      ]
+    },
+    {
+      "kind": "project",
+      "id": "portfolio-oop",
+      "title": { "ko": "객체지향 포트폴리오 페이지", "en": "Object-Oriented Portfolio" },
+      "summary": {
+        "ko": "지금 보고 있는 이 페이지입니다. 템플릿 HTML에 흩어져 있던 콘텐츠를 데이터와 객체로 옮기고, 검색·태그 필터·정렬·언어 전환·섹션 접기를 객체 간 협력으로 구현했습니다.",
+        "en": "The page you are reading. Content that was scattered across template HTML now lives in data and objects; search, tag filters, sorting, language switching and collapsible sections are built from cooperating objects."
+      },
+      "role": { "ko": "설계·구현·테스트 전체", "en": "Design, implementation and tests" },
+      "period": { "start": "2026-12" },
+      "stack": ["JavaScript", "HTML", "CSS", "node:test"],
+      "tags": ["javascript", "oop", "web", "testing"],
+      "links": [
+        { "label": "GitHub", "url": "https://github.com/junyeong03/portfolio-oop" }
+      ]
+    },
+    {
+      "kind": "project",
+      "id": "github-pages-blog",
+      "title": { "ko": "GitHub Pages 개인 사이트", "en": "Personal GitHub Pages Site" },
+      "summary": {
+        "ko": "Jekyll Clean Blog 템플릿으로 개인 사이트를 처음 만들어 GitHub Pages에 게시했습니다. 이 포트폴리오의 출발점입니다.",
+        "en": "My first personal site, published on GitHub Pages with the Jekyll Clean Blog template. The starting point of this portfolio."
+      },
+      "period": { "start": "2026-11", "end": "2026-11" },
+      "stack": ["Jekyll", "HTML", "SCSS"],
+      "tags": ["web", "jekyll", "github-pages"],
+      "links": [
+        { "label": "Repository", "url": "https://github.com/junyeong03/junyeong03.github.io" }
+      ]
+    },
+    {
+      "kind": "activity",
+      "id": "hufs-oss-team13",
+      "title": { "ko": "오픈소스 SW 수업 13조 팀 프로젝트", "en": "Open Source SW Course — Team 13" },
+      "summary": {
+        "ko": "팀 조직(26-HUFS-OSS-13)에서 저장소를 프런트엔드·서버·크롤러로 나누고, 역할별 작업 문서와 브랜치 규칙에 따라 협업했습니다.",
+        "en": "Worked in the 26-HUFS-OSS-13 organization with separate frontend, server and crawler repositories, following per-role task docs and branch rules."
+      },
+      "organization": { "ko": "한국외국어대학교", "en": "Hankuk University of Foreign Studies" },
+      "period": { "start": "2026-03", "end": "2026-06" },
+      "tags": ["team", "git", "open-source"],
+      "links": [
+        { "label": "Organization", "url": "https://github.com/26-HUFS-OSS-13" }
+      ]
+    },
+    {
+      "kind": "activity",
+      "id": "git-collaboration-practice",
+      "title": { "ko": "Git 협업 실습", "en": "Git Collaboration Practice" },
+      "summary": {
+        "ko": "포크, 브랜치, 풀 리퀘스트, 충돌 해결 등 GitHub 협업 흐름을 실습 저장소에서 반복 연습했습니다.",
+        "en": "Practiced the GitHub collaboration flow — forks, branches, pull requests and conflict resolution — in practice repositories."
+      },
+      "organization": { "ko": "한국외국어대학교", "en": "Hankuk University of Foreign Studies" },
+      "period": { "start": "2026-03", "end": "2026-04" },
+      "tags": ["git", "github"],
+      "links": [
+        { "label": "gitstudy05", "url": "https://github.com/junyeong03/gitstudy05" }
+      ]
+    }
+  ]
+}
